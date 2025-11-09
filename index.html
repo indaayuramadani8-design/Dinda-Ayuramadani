@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Dinda Ayuramadani</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo-area">
+      <div class="logo-box">DA</div>
+      <div class="site-name">Dinda Ayuramadani</div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#" onclick="showPage('home')">Home</a></li>
+        <li><a href="#" onclick="showPage('about')">About</a></li>
+        <li><a href="#" onclick="showPage('skill')">Skill</a></li>
+        <li><a href="#" onclick="showPage('pencapaian')">Pencapaian</a></li>
+        <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+        <li><a href="#" class="cta" onclick="showPage('contact')">Get in Touch</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HALAMAN HOME -->
+  <section id="home" class="active">
+    <div class="left-text">
+      <h1>HALO, PERKENALKAN<br>
+      NAMA SAYA DINDA AYURAMADANI<br>
+      BIASA DIPANGGIL DINDA</h1>
+    </div>
+    <div class="right-photo">
+      <img src="img/dinda.jpg.jpeg" alt="Foto Dinda">
+    </div>
+  </section>
+
+  <!-- HALAMAN ABOUT -->
+  <section id="about">
+    <div class="left-text">
+      <p>
+        Saya adalah siswi jurusan <b>Teknik Komputer dan Jaringan (TKJ)</b><br>
+        yang sedang menempuh pendidikan di tingkat Sekolah Menengah Kejuruan (SMK).<br>
+        Sebagai siswi TKJ, saya belajar berbagai hal seputar teknologi,<br>
+        khususnya di bidang jaringan komputer dan sistem operasi.
+      </p>
+      <br>
+      <p>
+        <b>Pengalaman:</b><br>
+        1. Menggunakan sistem operasi Windows dan Linux<br>
+        2. Instalasi sistem operasi & software<br>
+        3. Konfigurasi jaringan<br>
+        4. Mengoperasikan Cisco Packet Tracer
+      </p>
+    </div>
+    <div class="right-photo">
+      <img src="img/foto1.jpeg" alt="Dinda bekerja di lab">
+      <img src="img/foto2.jpeg" alt="Dinda di ruang komputer">
+    </div>
+  </section>
+
+  <!-- HALAMAN SKILL -->
+  <section id="skill">
+    <div style="text-align:center; width:100%;">
+      <h1 style="font-family:'Rock Salt', cursive; font-size:60px; margin-bottom:40px;">Skill</h1>
+
+      <div style="display:flex; justify-content:space-around; align-items:flex-start; font-size:24px;">
+        <div>
+          <h3>Cisco Packet Tracer</h3>
+          <ul style="list-style-type: disc; margin-left: 20px; text-align:left;">
+            <li>Routing</li>
+            <li>Switch</li>
+            <li>Inter VLAN</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Mikrotik</h3>
+          <ul style="list-style-type: disc; margin-left: 20px; text-align:left;">
+            <li>DHCP</li>
+            <li>Routing</li>
+            <li>Wireless</li>
+            <li>Firewall</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Debian</h3>
+          <ul style="list-style-type: disc; margin-left: 20px; text-align:left;">
+            <li>Basic server configuration</li>
+            <li>Ip Configuration</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HALAMAN PORTOFOLIO / PENCAPAIAN -->
+  <section id="pencapaian">
+    <div style="text-align:center; width:100%;">
+      <h1 style="font-family:'Rock Salt', cursive; font-size:60px; margin-bottom:20px;">Portofolio</h1>
+      <h3 style="font-style:italic; font-size:24px; margin-bottom:40px;">Sertifikat Pencapaian</h3>
+
+      <div style="
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 25px;
+        justify-items: center;
+        padding: 0 40px;
+      ">
+        <img src="img/Sertifikat Network Fundamental.jpeg" alt="Sertifikat Network Fundamental">
+        <img src="img/Sertifikat aguna(Virtual Machine Fundamental).jpeg" alt="Sertifikat Virtual Machine Fundamental">
+        <img src="img/technical introduction.jpeg" alt="Sertifikat Fortinet Technical Introduction">
+        <img src="img/Sertifikat PNETLab.jpeg" alt="Sertifikat PNETLab">
+        <img src="img/getting started.jpeg" alt="Sertifikat Fortinet Getting Started">
+        <img src="img/Sertifikat (INtroduction to the Threat).jpeg" alt="Sertifikat Fortinet Threat Landscape">
+        <img src="img/Sertifikat Linkedin.jpeg" alt="Sertifikat Generative AI">
+        <img src="img/Sertifikat CCNA.jpeg" alt="Sertifikat CCNA Introduction">
+      </div>
+    </div>
+  </section>
+
+  <!-- HALAMAN CONTACT -->
+  <section id="contact">
+    <div style="text-align:center; width:100%;">
+      <h1 style="font-family:'Rock Salt', cursive; font-size:60px; margin-bottom:30px;">Get in Touch</h1>
+      <p style="font-size:22px;">CONTACT</p>
+      <br>
+
+      <a href="https://mail.google.com/mail/u/0/#inbox" target="email">
+        <img src="img/email.png" alt="email" style="width:80px; margin:10px;">
+      </a>
+      <a href="https://wa.me/6285883219834" target="whastsapp">
+        <img src="img/WA.png" alt="WA" style="width:80px; margin:10px;">
+      </a>
+      <a href="https://www.instagram.com/nda.aproject?igsh=b2dwMXE3aWF4bjQ0" target="instagram">
+        <img src="img/IG.png" alt="instagram" style="width:80px; margin:10px;">
+      </a>
+      <a href="https://goo.gl/maps/16TddB72T2k9tCwj7" target="maps">
+        <img src="img/Maps.png" alt="maps" style="width:80px; margin:10px;">
+      </a>
+    </div>
+  </section>
+
+  <!-- Dekorasi umum -->
+  <img src="img/Kupu.png" alt="kupu-kupu" class="butterfly">
+  <img src="img/Panah.png" alt="panah" class="arrow" onclick="showPage('home')">
+
+  <script src="js/script.js"></script>
+</body>
+</html>
